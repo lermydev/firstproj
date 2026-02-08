@@ -1,0 +1,48 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Void Heroes"
+config/version="vA0.0.1"
+run/main_scene="uid://datbddvyclco"
+config/features=PackedStringArray("4.5", "Mobile")
+boot_splash/bg_color=Color(0.3934801, 0.3402, 0.54, 1)
+boot_splash/show_image=false
+boot_splash/image="uid://cnaopleu6erle"
+
+[autoload]
+
+Character="*res://Scripts/Select.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=3
+
+[file_customization]
+
+folder_colors={
+"res://Assets/": "teal",
+"res://Scenes/": "orange",
+"res://Scripts/": "purple",
+"res://Styles/": "red",
+"res://Versions/": "gray"
+}
+
+[physics]
+
+2d/default_gravity=1102.5299999999995
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=3
+renderer/rendering_method="mobile"
